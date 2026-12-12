@@ -1,4 +1,4 @@
-# Low-frequency EIS reconstruction — modular
+# Impedance Mapping Framework (IMF)
 
 
 Reconstruct the low-frequency part (< 1 Hz) of an electrochemical impedance spectrum from the mid/high-frequency part (>= 1 Hz). The core is a small, closed-form transfer model: an SOC-averaged baseline spectrum, a linear map from three mid-frequency log-magnitude deviations to every low-frequency point, and a single decaying phase gain.
